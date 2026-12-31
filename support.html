@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brimair Support</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c1414;
+      --card: #121e1e;
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #eef5f4;
+      --muted: #9eb3b0;
+      --accent: #3ed4b6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 48px 20px;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    nav { margin-bottom: 24px; font-size: 0.92rem; }
+    nav a { color: var(--accent); text-decoration: none; margin-right: 16px; }
+    nav a:hover { text-decoration: underline; }
+    h1 { font-size: 1.9rem; letter-spacing: -0.02em; margin: 0 0 8px; }
+    .lead { color: var(--muted); margin: 0 0 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 1.08rem; margin: 0 0 8px; }
+    p { color: var(--muted); font-size: 0.96rem; margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">Brimair</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+
+    <h1>Brimair Support</h1>
+    <p class="lead">Answers to common questions about Brimair for macOS.</p>
+
+    <div class="card">
+      <h2>How do I restore Brimair Pro on another Mac?</h2>
+      <p>Sign in with the same Apple Account in the Mac App Store, open Brimair, and click <strong>Restore Purchases</strong> in Settings or on the Unlock Brimair Pro sheet. Choose Lifetime, Yearly, or Monthly whenever you upgrade; basic monitoring stays free forever.</p>
+    </div>
+
+    <div class="card">
+      <h2>Why does Space Finder ask me to choose a folder?</h2>
+      <p>Brimair runs in the strict macOS App Sandbox and never inspects your files without permission. Choose any folder in Space Finder to check big files, exact duplicates, or folder growth. Every removal moves items to macOS Trash first so you can Put Back anytime.</p>
+    </div>
+
+    <div class="card">
+      <h2>Why are there no per-app memory numbers or numeric temperatures?</h2>
+      <p>macOS reserves exact per-app memory accounting for Activity Monitor, so Brimair links straight there in one click. For thermals, Brimair uses Apple's public thermal state (Nominal, Fair, Serious, Critical) to give honest, reliable guidance without private sensors.</p>
+    </div>
+
+    <div class="card">
+      <h2>Why does Maximum Capacity differ by 1% to 2% from System Settings?</h2>
+      <p>Brimair computes estimated maximum capacity from macOS battery registry values, which can vary by 1% to 2% from System Settings due to Apple's internal rounding.</p>
+    </div>
+
+    <div class="card">
+      <h2>How do I export or delete my local history?</h2>
+      <p>Open History or Settings to export your local summary archive as JSON or clear all stored history in one click. Both Export JSON and Delete All History are always free.</p>
+    </div>
+
+    <div class="card">
+      <h2>Need more help?</h2>
+      <p>Contact us at <a href="mailto:support@brimair.app">support@brimair.app</a> (update to your active support address before publishing) and include your macOS version and Brimair version.</p>
+    </div>
+  </main>
+</body>
+</html>

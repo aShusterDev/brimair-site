@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brimair - Calm Mac Health Companion</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c1414;
+      --card: #121e1e;
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #eef5f4;
+      --muted: #9eb3b0;
+      --accent: #3ed4b6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 48px 20px;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 2rem; letter-spacing: -0.02em; margin: 0 0 8px; }
+    p.lead { color: var(--muted); font-size: 1.05rem; margin: 0 0 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 { font-size: 1.15rem; margin: 0 0 10px; color: var(--text); }
+    p { margin: 0 0 12px; color: var(--muted); }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 16px; }
+    footer { margin-top: 32px; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Brimair</h1>
+    <p class="lead">A calm, local-only Mac health companion for macOS 14 and later.</p>
+
+    <div class="card">
+      <h2>Calm telemetry, 100% on your Mac</h2>
+      <p>Brimair watches processor load, local network counters, memory pressure, live battery charging wattage, macOS thermal state, disk activity, and folder-confined storage headroom without network requests, accounts, or background noise.</p>
+      <div class="links">
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+
+    <footer>
+      <p>Brimair for macOS. Local-only by design.</p>
+    </footer>
+  </main>
+</body>
+</html>
